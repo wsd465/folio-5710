@@ -1,0 +1,905 @@
+[
+  {
+    "name": "FOLIO_BB-0556_Main.zip",
+    "bytes": 447433643,
+    "sha256": "5f156b82dc36d01145384a04108c04768f2025802eb45c307d029b42a15ad982",
+    "parts": [
+      {
+        "name": "FOLIO_BB-0556_Main.zip.001",
+        "bytes": 83886080,
+        "sha256": "99d817c74bf1365d277d2adb3aa326745f2cf487b15b5466f28efaef08f411a6"
+      },
+      {
+        "name": "FOLIO_BB-0556_Main.zip.002",
+        "bytes": 83886080,
+        "sha256": "56b53276d17cbd8d98e5a7d7e1e8f3b4773a1176926a23d98aad2417f82b7794"
+      },
+      {
+        "name": "FOLIO_BB-0556_Main.zip.003",
+        "bytes": 83886080,
+        "sha256": "45177b1c9436bbe7913458c9ab151b686c9b007bdb0ced81383b6feba322afba"
+      },
+      {
+        "name": "FOLIO_BB-0556_Main.zip.004",
+        "bytes": 83886080,
+        "sha256": "88c55ae7a2ba2f3789e135ff02a493d779833e1c99dedd2d721f9ad24a5ae60b"
+      },
+      {
+        "name": "FOLIO_BB-0556_Main.zip.005",
+        "bytes": 83886080,
+        "sha256": "bc480b6c6d34fd68b6a58384d66800db7e496bc72d5e3ee1b5b9716d3bbe372c"
+      },
+      {
+        "name": "FOLIO_BB-0556_Main.zip.006",
+        "bytes": 28003243,
+        "sha256": "a278d5d673c0290e4f7845dba8f919606830fd3df963fd61448d5eb380b928b3"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH010_0001-0080.zip",
+    "bytes": 620182552,
+    "sha256": "b13a83d3880780568e2b28adb88a88706deff216006ed09b776013d6f9e1eb47",
+    "parts": [
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.001",
+        "bytes": 83886080,
+        "sha256": "f9cd057edd95c120226945675806ae813eab558d421ec458672c5a8f2a6b0778"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.002",
+        "bytes": 83886080,
+        "sha256": "3472283557b8039983d499cfbc511623c8009e3dcecaa1a02d899a013e36c845"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.003",
+        "bytes": 83886080,
+        "sha256": "b7cb2dfd1a86dbb77fe1934e2b5a4dce7de3eb16ebbe2beef59109adf643f497"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.004",
+        "bytes": 83886080,
+        "sha256": "e62db1adf8ce60aadc16177a723690c172c9f6bcc928fed6a10d2b0ee6572748"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.005",
+        "bytes": 83886080,
+        "sha256": "75f32557967735e6a589c0c155e2e23efdf0a6bb0156669e67ae165760b40ee8"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.006",
+        "bytes": 83886080,
+        "sha256": "17a8ee62a5d7235493fc7f396df969bf2f2008ff362a4970ee6259e00d0e135a"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.007",
+        "bytes": 83886080,
+        "sha256": "46a300190bd9940a4751e9c06fbc9d71dec1446f29078cb53b0b3a81b76bee20"
+      },
+      {
+        "name": "FOLIO_SH010_0001-0080.zip.008",
+        "bytes": 32979992,
+        "sha256": "4ce518af1358c490647ee36e1359ce18e74cda467447522b25b78ad5088f4222"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH010_0081-0160.zip",
+    "bytes": 585752090,
+    "sha256": "4ec9ace2c0f7ce95610ade0a9a15e5cbdbaf4cbce5dc0d75aa8d96728399ce33",
+    "parts": [
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.001",
+        "bytes": 83886080,
+        "sha256": "cf99fa347844890d2a2f5f035eec994a6cc2033a3dfbb744b6d6e5f36b507282"
+      },
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.002",
+        "bytes": 83886080,
+        "sha256": "71ecb2b79cd6d6ce3f226a6952a00d3194ded0b70033d8d6193a88fd100bd51c"
+      },
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.003",
+        "bytes": 83886080,
+        "sha256": "9d66c4bc8b636d2d5850af13bb6a59daff851137b300c90612041e427ed14480"
+      },
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.004",
+        "bytes": 83886080,
+        "sha256": "133aa31a09d9068a021d34ed64e60c738260b1d9d0d4c5bae8c03fa8cc4c819a"
+      },
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.005",
+        "bytes": 83886080,
+        "sha256": "cce7485556779695ee1e5a1c53114391c42b5e2936daeedbc45aa6d5d5283740"
+      },
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.006",
+        "bytes": 83886080,
+        "sha256": "4ec80d37659030faa2b971128054a4c83c60a9f2ee161b06784ef3b482589bbe"
+      },
+      {
+        "name": "FOLIO_SH010_0081-0160.zip.007",
+        "bytes": 82435610,
+        "sha256": "c87ebb7c11306b653c40fc4886aef0f6bcbd48567acc9f6d1a50053e923f781c"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH010_0161-0240.zip",
+    "bytes": 583281542,
+    "sha256": "8d07b0462f40a4824f259841a2d891f3b63e363016b29b06d816a175ac34c10c",
+    "parts": [
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.001",
+        "bytes": 83886080,
+        "sha256": "67af9b77a51e49df5f48eca6848fd341e6e12f8fd85b24d395335ab0264e327a"
+      },
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.002",
+        "bytes": 83886080,
+        "sha256": "32eb5bbc11d67370c26c550f2164f2049fa82c4bb1513728ab639c28cc4c46e2"
+      },
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.003",
+        "bytes": 83886080,
+        "sha256": "2d21e4a17735a9e22c63fe09c84ceb0f07be787f3a4ae04b11bc4b6b24dbe796"
+      },
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.004",
+        "bytes": 83886080,
+        "sha256": "81361a8500db99ae78fe7ff7d55ca40fe4b8990c6f5926863aaa4aa6d31f6345"
+      },
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.005",
+        "bytes": 83886080,
+        "sha256": "baf9b07bd4c0beeb2d4fad4d8c4d043be9c9206d9f6d20d0a26bdfaf5c20372c"
+      },
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.006",
+        "bytes": 83886080,
+        "sha256": "0ca6589bdea4fa26e2bd9d3879fad28c69ed5447ee78334071ba228668a598f9"
+      },
+      {
+        "name": "FOLIO_SH010_0161-0240.zip.007",
+        "bytes": 79965062,
+        "sha256": "41495b5a9aa35e8e9c8bc6eb1bfd3d27be63b07733469bd1fb4c6dd7e7b5c650"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH020_0001-0080.zip",
+    "bytes": 747345984,
+    "sha256": "28b2e328d04d8e709adf241d432107e561f23bca8a5a95a0d88fb3950c5ef0e3",
+    "parts": [
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.001",
+        "bytes": 83886080,
+        "sha256": "08ef398be7ba6ae03b709717196aeffc784a345f1b33e50abf8d9748db3b9fd1"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.002",
+        "bytes": 83886080,
+        "sha256": "257ca2074007eea967fa6ee89e445933a9528ff006bafff73d88e9ce9e9131fa"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.003",
+        "bytes": 83886080,
+        "sha256": "db3675ca72a60a7f9a49c3d1a5392fed9f676592faceffeaf03f524b2ed7dfaf"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.004",
+        "bytes": 83886080,
+        "sha256": "fb4c3d5062c35125f60c460c21ccdb2fdea97939faeb7df848318ca6a1c06532"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.005",
+        "bytes": 83886080,
+        "sha256": "4d6b0de00fe1e02f1a16623ad07d8f5e9b4c4f5c3d83411dd4b607711b35379b"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.006",
+        "bytes": 83886080,
+        "sha256": "2677f3c43e2d899c8a3296dbf46c53b6478ffe496c5b929ff210b6a891057cc9"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.007",
+        "bytes": 83886080,
+        "sha256": "be5b2da617f1c176d13093ec12a7f5aa139301e3061dbce0ea99740f2bfac09d"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.008",
+        "bytes": 83886080,
+        "sha256": "e662913de75a6d0e4a6b8af71611ef7d158cbefa83108a67ab1932039d196917"
+      },
+      {
+        "name": "FOLIO_SH020_0001-0080.zip.009",
+        "bytes": 76257344,
+        "sha256": "5281654ceaed3ba780fd2444280f5776c3deb8fd653966c65ac07e45eb4f1eec"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH020_0081-0160.zip",
+    "bytes": 776655172,
+    "sha256": "694ec5c3a5888a25857b0963bf43e598a741d73d7b7e2b075c558aed3984ca13",
+    "parts": [
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.001",
+        "bytes": 83886080,
+        "sha256": "b6b46da4c702f366fd2f482fd8429b33cdb2b24905eced106996c6336ac44fdd"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.002",
+        "bytes": 83886080,
+        "sha256": "67d5d096bc0cbf5df53c808164c870e306742408d7dfa7502cdb33e9563ebddd"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.003",
+        "bytes": 83886080,
+        "sha256": "05875e97167463f678f07c5df16d260de2756f17a902496d3db2198f0fca3e97"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.004",
+        "bytes": 83886080,
+        "sha256": "2a6673b5102f416a90a27289482905211b78796fa53f6922634dbc431de06708"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.005",
+        "bytes": 83886080,
+        "sha256": "8697caba0acd57cd8e35ab44f2d25b00018934f9204e1b80f429242b8ff7519e"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.006",
+        "bytes": 83886080,
+        "sha256": "5990b5fb32319e938ee6570676b1df5c3d36c744d3b7e4aa5b57120e03882933"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.007",
+        "bytes": 83886080,
+        "sha256": "d9abf1292157fc39c7d186998d77583e85f03b3b22560743517bcddb0ef4692f"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.008",
+        "bytes": 83886080,
+        "sha256": "eec85ca76a02c26152af2033d4d7997fd870f2da94d82a9f0f11b4c6d4ccae15"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.009",
+        "bytes": 83886080,
+        "sha256": "3652d6d1bdba179f318620474ba2466a15e13c5a7d847b595e39a960383694ca"
+      },
+      {
+        "name": "FOLIO_SH020_0081-0160.zip.010",
+        "bytes": 21680452,
+        "sha256": "d8d22866c22d2939f20001d3871f56d0ec9826ac2d6eb9234f1a126e397d7d69"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH020_0161-0240.zip",
+    "bytes": 780912580,
+    "sha256": "a5366afda4ee2b26f68a5495a6d013265fb58241dee07f1cf9fbcbf150724a39",
+    "parts": [
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.001",
+        "bytes": 83886080,
+        "sha256": "f8ebca9252f29b763f4e519923eb565733412d430761a18bfb8fd5bb5fed6f12"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.002",
+        "bytes": 83886080,
+        "sha256": "afb068da8f5fa68bd40f9030362b850beefe144bff79009a2980147268448c4d"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.003",
+        "bytes": 83886080,
+        "sha256": "fac658c008db596e0868fa9f8adf460b2e0184ccf5caea92fd86fcc403534b21"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.004",
+        "bytes": 83886080,
+        "sha256": "d0f87aa05e47463cae0c59a2064b6bfbf69aa4122806b58b4c2d66105087fcc0"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.005",
+        "bytes": 83886080,
+        "sha256": "1b205eed08246b0c4ea5ba239143a5a2190322f1bcee114b81b7272799e5116e"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.006",
+        "bytes": 83886080,
+        "sha256": "71e5048ee3d3f732aeeb4f8b30068a0e3f22f76a3273f1edd39da8d8c434b120"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.007",
+        "bytes": 83886080,
+        "sha256": "51c8c582812fbf0258d09014198435607c8a5e1591699856a14a29eccbe8d8eb"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.008",
+        "bytes": 83886080,
+        "sha256": "d9553403406fbaf2ecf189d81026c8755de795e2c9c0b8979d8d3003cbf6e69a"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.009",
+        "bytes": 83886080,
+        "sha256": "2929182f424630b1625cd02408c1366eef1646a3087505a5ca886173949e6310"
+      },
+      {
+        "name": "FOLIO_SH020_0161-0240.zip.010",
+        "bytes": 25937860,
+        "sha256": "a76767161d27e8e65a56e5f54daf11ac95d6b48bdcc41afcf49694d42358cc35"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH030_0001-0080.zip",
+    "bytes": 836009435,
+    "sha256": "1594be0ba331fb7c609194704822e349f20832579d411c9a3a1b3920e86800d9",
+    "parts": [
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.001",
+        "bytes": 83886080,
+        "sha256": "428bfaacc221b1caa810929989401857055be92434aeae5ce585e045ab1ff7a6"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.002",
+        "bytes": 83886080,
+        "sha256": "3c53fb5ec4383f17ae648f9022344d2e4ff1b193867be83a132d57a0a114f302"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.003",
+        "bytes": 83886080,
+        "sha256": "a2b38c6d7d3a8ba76215198cf78ece60f355dce2dee52d62fdf645f87abe0a8d"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.004",
+        "bytes": 83886080,
+        "sha256": "2b25dd75a9deb6c006d883b331c7b3bf8bd698b68226097d1448f1436610911b"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.005",
+        "bytes": 83886080,
+        "sha256": "1e12271303f749714dfae85ecaa450653d50a806620a2a7a15a4cac8b684e393"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.006",
+        "bytes": 83886080,
+        "sha256": "70b9bb7701eac21deb975889b1e54965b258792a486a75ab198c2ec2a8870fa2"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.007",
+        "bytes": 83886080,
+        "sha256": "bd4703ab356bbfe5c68a4256628e64e0924bb98438f21479ad1d8bc3f695f3f4"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.008",
+        "bytes": 83886080,
+        "sha256": "f1c788c11af003f1750b8ebc220714285ec8ea9b5e333db940846ce5b1f0089e"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.009",
+        "bytes": 83886080,
+        "sha256": "91e32ab12224f1a7c111e3d86ec362f7f88b26af9ccf664ef99995b0c3820ba8"
+      },
+      {
+        "name": "FOLIO_SH030_0001-0080.zip.010",
+        "bytes": 81034715,
+        "sha256": "12834c146b3519806754d3d1888108f56a0d2dcbfc663c43e512450889b2a48f"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH030_0081-0160.zip",
+    "bytes": 685807806,
+    "sha256": "479812c98c3f99528314cd0840698b36940cfb168d4586aeb1283b6b9b7ae58b",
+    "parts": [
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.001",
+        "bytes": 83886080,
+        "sha256": "1cf7de40f8b42afcfe28835ee62e6f9c815858b42739d681f44f9d768bf3fa6a"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.002",
+        "bytes": 83886080,
+        "sha256": "bb2311099e06fb431c31657a1237ac3bf120f9c68b708636ba5395c0fac51753"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.003",
+        "bytes": 83886080,
+        "sha256": "1bd7ca47c5d55099105fd33541f7bdd6fe1a9c830c4eb58f14fc9532d794edf5"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.004",
+        "bytes": 83886080,
+        "sha256": "ceed1253deb094ff4cc9f5e7b2531609e702614a2ae7fb236118793022143664"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.005",
+        "bytes": 83886080,
+        "sha256": "e0a75403693b54a21438a66668431265bce9548324df15ba3e6e064f8b1a49aa"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.006",
+        "bytes": 83886080,
+        "sha256": "da8ae06bfb89752fa4a20efe39d11d4bbbe0f18ba5977bf36401a8ce9482dce1"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.007",
+        "bytes": 83886080,
+        "sha256": "6b5816e062a9c9f89a117a3c0479c048c2d34c0ee8d8316c7748f703664b885c"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.008",
+        "bytes": 83886080,
+        "sha256": "1515de5247be8aefb068e31ac583562e63be1db0bc12138829443050920601a7"
+      },
+      {
+        "name": "FOLIO_SH030_0081-0160.zip.009",
+        "bytes": 14719166,
+        "sha256": "22ed3a21cc6b0e3e4e6c7e9d06701d4b22a56642e654cf2081c6f959af07ee3a"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH030_0161-0240.zip",
+    "bytes": 569301339,
+    "sha256": "dd6d85de4a5ca4f8928074b6f618139867563e4d5beb69e12dc8cfe6133abe93",
+    "parts": [
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.001",
+        "bytes": 83886080,
+        "sha256": "da17323a93187f26802d19a180fc7b10e2310ab54096db40425372621f96aac2"
+      },
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.002",
+        "bytes": 83886080,
+        "sha256": "0b708ea307166aa6e2b455dad51d978dc4896d9d5e160e3711a193ccaeff51f6"
+      },
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.003",
+        "bytes": 83886080,
+        "sha256": "f3aa187ec3987686ea63d9fb1fc8526c747b9344cf2d54b41dca44fdb6fa8e9d"
+      },
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.004",
+        "bytes": 83886080,
+        "sha256": "4a05cc0c24158df2d5b5d1264222be12e66180f41df4da3699518d79d38e9deb"
+      },
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.005",
+        "bytes": 83886080,
+        "sha256": "492353c52b2df23f030960575d3db54791dfad41e9376940b6ebfcf77720e272"
+      },
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.006",
+        "bytes": 83886080,
+        "sha256": "b0576a1a3733004bce7975e9cadadc92c22b47f3dcf751c12f177b2e2845e171"
+      },
+      {
+        "name": "FOLIO_SH030_0161-0240.zip.007",
+        "bytes": 65984859,
+        "sha256": "e9c8c30c33a50937f0215c3c62fb73da66ca6b106d5695ca6cb56f47f6749d8e"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH040_0001-0080.zip",
+    "bytes": 591035540,
+    "sha256": "0268bc2dc64e2e210bb6233c01f363331e4e80070e913b2c66f47d7af580234d",
+    "parts": [
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.001",
+        "bytes": 83886080,
+        "sha256": "2a648b3e1ac361eed13e195b14711061ac234766757e6aef0588c7f6629c5f96"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.002",
+        "bytes": 83886080,
+        "sha256": "7208d48e31e919ac77349216509c753007a26b95b5533b59a541810ee21d2940"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.003",
+        "bytes": 83886080,
+        "sha256": "fe78a54030b054d24f9e0d1cad0e15707f0da6b72d2c73d89a681b6750dab91d"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.004",
+        "bytes": 83886080,
+        "sha256": "6fc9a6327191e40a4cc354a9a136f3279c7c725b75e798743c94034917497651"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.005",
+        "bytes": 83886080,
+        "sha256": "665a840133f773a33439cfa432248df49e3eed490ac0c493977fb7121b668d02"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.006",
+        "bytes": 83886080,
+        "sha256": "be4e4d1ebe0cfdab34dffd0b5655c7289bf8928e330427f7954fdd84ec92aed0"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.007",
+        "bytes": 83886080,
+        "sha256": "0c00c26e126e20664726ea5175fd11cdba24492840986126eede59fdaa1f7de8"
+      },
+      {
+        "name": "FOLIO_SH040_0001-0080.zip.008",
+        "bytes": 3832980,
+        "sha256": "956f542e3ee57ff4ed294d57ffffdea39420844618e6b85ffa1519e075e90286"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH040_0081-0160.zip",
+    "bytes": 651994689,
+    "sha256": "13a96ccfea9eaaf923a321ca25ceb5b225ddda4356df898fc9f7377018a3feab",
+    "parts": [
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.001",
+        "bytes": 83886080,
+        "sha256": "9f83a6b97a779362023cc6d3e1ea8798e94c8424047bedd97632eef5bdef0ba0"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.002",
+        "bytes": 83886080,
+        "sha256": "b8243dd0394e214d5235ca034727a439a0c82cdf53716dde82e7d2c6efcb65e2"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.003",
+        "bytes": 83886080,
+        "sha256": "3d58ff53f60403f75c312e1ecdaa21c651f6173c0739eba93e5022db0eb247d9"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.004",
+        "bytes": 83886080,
+        "sha256": "b481ea79a16990f0cbc5267984ad5a0a3c939c20ac3ac621def6c77621552bb7"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.005",
+        "bytes": 83886080,
+        "sha256": "4e01ee492567c2ebc14d5dd979748e62472bbe42a41551f324ac22c0028d3cde"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.006",
+        "bytes": 83886080,
+        "sha256": "598a2cb4e323776c39a62ee2a4ee82fe2d9f8b91b557d98eedcc06f5f9c189e1"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.007",
+        "bytes": 83886080,
+        "sha256": "2dd18e03fb4d34cd5e03be85451f5a56aba49c8426a1d5a1e169860d38b7a2c2"
+      },
+      {
+        "name": "FOLIO_SH040_0081-0160.zip.008",
+        "bytes": 64792129,
+        "sha256": "467b9274cd21ea1a59e8eacb7453fd37254d9a72322d041f0f03b235c6652354"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH040_0161-0240.zip",
+    "bytes": 648133045,
+    "sha256": "ae03ee0b10f7f46676ae1874f3a139f003a55c294f92d7872ae7f7419a4b7074",
+    "parts": [
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.001",
+        "bytes": 83886080,
+        "sha256": "355088c129fb28df208930ef8480265d288035f495a5273247c18e7f3fdbdc86"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.002",
+        "bytes": 83886080,
+        "sha256": "3c9e14c1831c854ee9feb15d6c9b5823964500182a1bae4ada8a45b5d867cfbe"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.003",
+        "bytes": 83886080,
+        "sha256": "4da74dc79dfc437b99aa52dd4eee7ca755e51228543fd9a66d8de56154ec2663"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.004",
+        "bytes": 83886080,
+        "sha256": "369af1d729a9fe7bfea110646c95661838816b45362a8bcc5c54b66a02f8f83d"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.005",
+        "bytes": 83886080,
+        "sha256": "ea5e5105d35db563e0bfa6582ec6493bfc7185cebf7ce832dea72dc999afa46b"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.006",
+        "bytes": 83886080,
+        "sha256": "1c15b599d438163e1a1226d6e640397b6bc151ef0ff7460fbfe1c7b0a57b1612"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.007",
+        "bytes": 83886080,
+        "sha256": "19f25a56308feb8eaaaf87a0f0ed348c41616d5d56739cedf7484c05883c1e54"
+      },
+      {
+        "name": "FOLIO_SH040_0161-0240.zip.008",
+        "bytes": 60930485,
+        "sha256": "587ecc80f9c38dd51140f8f8b4cdef59736fe076e26564c717418b7749c4adbc"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH050_0001-0080.zip",
+    "bytes": 633671136,
+    "sha256": "88e5447ef09055bde1d43a008f1a4c85b6678d93063503234ae62adcc4f4fbec",
+    "parts": [
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.001",
+        "bytes": 83886080,
+        "sha256": "980ffbc8a89db6aa1c33ed0a59e8b23d1d3bb274dac34120481cf4e6008795e1"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.002",
+        "bytes": 83886080,
+        "sha256": "a3f6f6b3706ac9586168434e7fddb40ae7f79551eb2703ee21a45eb8e90595f2"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.003",
+        "bytes": 83886080,
+        "sha256": "7c0e783c63f95daa715a787bcf17091b99b801c069a8be2320b0bf3bdf721b38"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.004",
+        "bytes": 83886080,
+        "sha256": "e4d436a2504d0f633cb9fbd340992461165525ac4925208d3ee7254c5fa3d597"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.005",
+        "bytes": 83886080,
+        "sha256": "006dfc452968dd65114c4c0b46c6a6ad4d859329aa3a98acd502b7d13e341d43"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.006",
+        "bytes": 83886080,
+        "sha256": "2288f95bcf1ff8342066368e47f0c6e363b4b900f18c45b769ca30e5c7142950"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.007",
+        "bytes": 83886080,
+        "sha256": "b6e546c6d38d24a6a347d6b3d4e18f8202129ac14e8d10d7cb515e4fa62f806b"
+      },
+      {
+        "name": "FOLIO_SH050_0001-0080.zip.008",
+        "bytes": 46468576,
+        "sha256": "3e404d892abd40fe82eaf460c6f110e5b69f64c43017a71861b8cda266c85ddd"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH050_0081-0160.zip",
+    "bytes": 612633407,
+    "sha256": "c464b1c6756f1449e87684da62c8fbecb0faaa96a039f4dc43e44ebaf98d460b",
+    "parts": [
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.001",
+        "bytes": 83886080,
+        "sha256": "9226c948900a8f4190f71441951745126248b073adc7e6c1aa5762e350c1a39a"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.002",
+        "bytes": 83886080,
+        "sha256": "d7677038e5d6ad77ff12fc608123101eb9932bd0793d69aab4c2e6c797f6d87b"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.003",
+        "bytes": 83886080,
+        "sha256": "c2d1e04044edb3fe293c80feb4887c7a01d4cc9465fd3eb59f703378489b188d"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.004",
+        "bytes": 83886080,
+        "sha256": "ef40d1332b4daf5864263344fa3f19f127070d8188e6916e6b2e3739534317ff"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.005",
+        "bytes": 83886080,
+        "sha256": "f7d0e13093c09020a051f668895038179666584a0a903c8917752959c95b4222"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.006",
+        "bytes": 83886080,
+        "sha256": "b9b8d3c20be7eda526f5b2c2e89aa8d4aebf3053dd0a2aba39c62cf5543cb09f"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.007",
+        "bytes": 83886080,
+        "sha256": "ec822aded32c5fff44e0c7d128d54e6c726e57e547a9cc8847753a7218158b29"
+      },
+      {
+        "name": "FOLIO_SH050_0081-0160.zip.008",
+        "bytes": 25430847,
+        "sha256": "695d18d24ca7ef14f2c701b7b71c427d4ff65f4541274a902312d168dffe6f80"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH050_0161-0240.zip",
+    "bytes": 591211819,
+    "sha256": "49451e154c6d9c4a8d17833f55495a32cac9437810961903d11638554a724161",
+    "parts": [
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.001",
+        "bytes": 83886080,
+        "sha256": "5e18bea6a5aa707493a6979a23a3ab14e2f7a37fb71645d13d1984743ffe407b"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.002",
+        "bytes": 83886080,
+        "sha256": "69d669c004fc74a0cf577d50c4abcfac3d987a5d969870046b24721c65e63b1b"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.003",
+        "bytes": 83886080,
+        "sha256": "c8ec04baf79b8cf54fd373477e35f8caacdf9b382f57e6e2314ed494486dd132"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.004",
+        "bytes": 83886080,
+        "sha256": "1632719a17d6580c81e42d0ccd80be77c7a5d4fdb603a82d3bfd993639a0a8cf"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.005",
+        "bytes": 83886080,
+        "sha256": "0a01b38f2ab45391a478c8628b6ac9a52d9a778b79c0e07e171a30c20df4802b"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.006",
+        "bytes": 83886080,
+        "sha256": "f3d3aea706af631f0e5547d02b6b1435cad3de21bfb016d4ce8df8459c8b1972"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.007",
+        "bytes": 83886080,
+        "sha256": "3b44990e4b9efaab7c18c356cd6b95961bb90e7b7d74dae0ec9a92ecb1421ac4"
+      },
+      {
+        "name": "FOLIO_SH050_0161-0240.zip.008",
+        "bytes": 4009259,
+        "sha256": "5ee6e808d51e557bc4fb8b6e541e11d62cb806645f7c7bdbb600bbfff98a5eb9"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH060_0001-0080.zip",
+    "bytes": 593442933,
+    "sha256": "ad4075d186022252a0a79fe9bdbe9e8caf6d9eb90e2e2adecad3e2a2b4176032",
+    "parts": [
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.001",
+        "bytes": 83886080,
+        "sha256": "c473880a1bad991013d099aeedc80f22a7c3ed4a2a49fabd485039b46c505612"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.002",
+        "bytes": 83886080,
+        "sha256": "4f8cfc8908d698631dfa14c04cc01f0506d9a4fef637fbd323bff52c55fb059a"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.003",
+        "bytes": 83886080,
+        "sha256": "121b8e5dc1bb2e195317576812c5b2997154d6c05b8bf4c2505c84089a217b08"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.004",
+        "bytes": 83886080,
+        "sha256": "0a6f0fe14173e26efd573aca371bd709460169d606d8ce63a56161294b024f2e"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.005",
+        "bytes": 83886080,
+        "sha256": "3f1f91e83378644adb94ba0577afda8dbb77603ce3dc9f1da2579c40ef5c55a1"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.006",
+        "bytes": 83886080,
+        "sha256": "1b2b591486e1486676ecffeda327824d1c61144d04e2dc7f00f09043ce19e0e0"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.007",
+        "bytes": 83886080,
+        "sha256": "ff158b2b6131b5b166f84a594b016d7f3ca3878f57d3def2e582be688e35fa94"
+      },
+      {
+        "name": "FOLIO_SH060_0001-0080.zip.008",
+        "bytes": 6240373,
+        "sha256": "b4d8237ec58ba159ac5c1783ac5e100f463e04352ab0dc0bb426a9677b11327d"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH060_0081-0160.zip",
+    "bytes": 550581225,
+    "sha256": "6a181ab174719952890bd7702d075f8ad4a3a23587400b0f7dd6fd96cf71cb7c",
+    "parts": [
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.001",
+        "bytes": 83886080,
+        "sha256": "1c8581941c8b171fd17e192d54c1e13851850e4a677ffff4cdd1385368ce96e1"
+      },
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.002",
+        "bytes": 83886080,
+        "sha256": "16685c60b71370b1a16d12f791ed0fef49e6e1dd5358f0a3368654684fd6421f"
+      },
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.003",
+        "bytes": 83886080,
+        "sha256": "2e7831d9128d5b4e5cd7e01ed8e3b4b6fd4b47b13fdd3bf65c3a2557314e0add"
+      },
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.004",
+        "bytes": 83886080,
+        "sha256": "f49aa542f40c05671da352d52f9eb6325eca1f91f1015a6273e1b4bd501ddd0c"
+      },
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.005",
+        "bytes": 83886080,
+        "sha256": "c0cb9e5c6e1bd742e4e4618ae720a4c4d114d5ad632e8f327f0cace3cad67304"
+      },
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.006",
+        "bytes": 83886080,
+        "sha256": "ca31b25ce54d8260e275104e4c89143544ca964d295e30a659180bab2b6589f4"
+      },
+      {
+        "name": "FOLIO_SH060_0081-0160.zip.007",
+        "bytes": 47264745,
+        "sha256": "d327b54662352d34e6da91c27f5b2f39c8a71b22c8e76183de65afa55a553672"
+      }
+    ]
+  },
+  {
+    "name": "FOLIO_SH060_0161-0240.zip",
+    "bytes": 623626886,
+    "sha256": "19677aafc857cf7690f37df0f81346df7ce1bd5fc5deceea03221273e9d2d596",
+    "parts": [
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.001",
+        "bytes": 83886080,
+        "sha256": "63f9b30b1b62b6d3445357af02824401eeaf6d1d6888307db63eaf79061ad442"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.002",
+        "bytes": 83886080,
+        "sha256": "c46c18f5764995a4a5b7aea56a1b830909dba62ed8e3739876358c0b1640ff76"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.003",
+        "bytes": 83886080,
+        "sha256": "6cd655c8eea6c352dfcc09f84d454404170999ae470b901994e67be2321c6774"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.004",
+        "bytes": 83886080,
+        "sha256": "816078aa2f6c2f6823d0740930d08e4a92009b85329097d3219b314c775841dc"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.005",
+        "bytes": 83886080,
+        "sha256": "27b4fb3fe5df1d2955553533d0279038ee504932209ef01d4bf84cdb6be0101b"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.006",
+        "bytes": 83886080,
+        "sha256": "140b453d0280f3f0bb05e048dd1a173e29b0eef110b0d1be79eee1f25eb21c8b"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.007",
+        "bytes": 83886080,
+        "sha256": "52fc600e6d962df167102153a9dee35a3dbf8095427f071c31462cc6eeab18ad"
+      },
+      {
+        "name": "FOLIO_SH060_0161-0240.zip.008",
+        "bytes": 36424326,
+        "sha256": "e4f3a645b25485b2bc8c68c7b7230a769b5f1aa7231f2bf55783e128237b569c"
+      }
+    ]
+  }
+]

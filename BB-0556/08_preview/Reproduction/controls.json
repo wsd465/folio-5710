@@ -1,0 +1,11 @@
+{
+  "frame": 120,
+  "gathering_16_before": 2.271435260772705,
+  "gathering_16_after": 2.3641602993011475,
+  "stage_before": 0.11016026139259338,
+  "stage_after": 0.10999999940395355,
+  "colour_changed": true,
+  "rebaked": true,
+  "original_overwritten": false,
+  "denoiser": "OPTIX"
+}

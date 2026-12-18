@@ -1,0 +1,7 @@
+﻿镜号,镜头,开始秒,结束秒（不含）,起帧,止帧,帧率,工程,动画内容
+SH010,Unfold,0,10,1,240,24,01_project/SH010.blend,整本分解与合拢
+SH020,The spine,10,20,241,480,24,01_project/SH020.blend,装订线与书脊
+SH030,Gold leaf,20,30,481,720,24,01_project/SH030.blend,烫金封面抬升
+SH040,Sixteen gatherings,30,40,721,960,24,01_project/SH040.blend,十六组书帖展开
+SH050,In suspension,40,50,961,1200,24,01_project/SH050.blend,完整分解图环绕
+SH060,Return,50,60,1201,1440,24,01_project/SH060.blend,书帖、封面和书脊依次归位

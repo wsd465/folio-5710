@@ -1,0 +1,92 @@
+[
+  {
+    "shot": "SH010",
+    "objects": 97,
+    "bones": 20,
+    "animated_camera": "Camera | SH010",
+    "lights": 4,
+    "cache": [
+      -35,
+      240
+    ],
+    "dependencies": [],
+    "output": "//../04_render/SH010/"
+  },
+  {
+    "shot": "SH020",
+    "objects": 97,
+    "bones": 20,
+    "animated_camera": "Camera | SH020",
+    "lights": 4,
+    "cache": [
+      -35,
+      240
+    ],
+    "dependencies": [],
+    "output": "//../04_render/SH020/"
+  },
+  {
+    "shot": "SH030",
+    "objects": 98,
+    "bones": 20,
+    "animated_camera": "Camera | SH030",
+    "lights": 4,
+    "cache": [
+      -35,
+      240
+    ],
+    "dependencies": [],
+    "output": "//../04_render/SH030/"
+  },
+  {
+    "shot": "SH040",
+    "objects": 98,
+    "bones": 20,
+    "animated_camera": "Camera | SH040",
+    "lights": 4,
+    "cache": [
+      -35,
+      240
+    ],
+    "dependencies": [],
+    "output": "//../04_render/SH040/"
+  },
+  {
+    "shot": "SH050",
+    "objects": 98,
+    "bones": 20,
+    "animated_camera": "Camera | SH050",
+    "lights": 4,
+    "cache": [
+      -35,
+      240
+    ],
+    "dependencies": [],
+    "output": "//../04_render/SH050/"
+  },
+  {
+    "shot": "SH060",
+    "objects": 97,
+    "bones": 20,
+    "animated_camera": "Camera | SH060",
+    "lights": 4,
+    "cache": [
+      -35,
+      240
+    ],
+    "dependencies": [],
+    "output": "//../04_render/SH060/"
+  },
+  {
+    "timeline": "FOLIO_60s",
+    "strips": 8,
+    "frames": 1440,
+    "missing_files": 0
+  },
+  {
+    "timeline": "FOLIO_PNG_Master",
+    "strips": 8,
+    "frames": 1440,
+    "missing_files": 0
+  }
+]

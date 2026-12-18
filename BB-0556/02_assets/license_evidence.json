@@ -1,0 +1,33 @@
+{
+  "order": 5710,
+  "code": "BB-0556",
+  "version": "1.1",
+  "authorization": "02_assets/权属与授权附件.md",
+  "provenance": "02_assets/创作与权属说明.md",
+  "inventory": "02_assets/素材清单.csv",
+  "third_party_media": [],
+  "permissions": "交付方已确认本订单客户可按订单及双方书面约定的用途使用有权授予的工程、图序、成片和音轨。公开下载仅供审看与核验。",
+  "records": [
+    {
+      "item": "模型、材质、骨骼、动作、摄影与光照",
+      "evidence": "01_project/SH010.blend 至 SH060.blend；08_preview/Checks.json；08_preview/ControlTest.json",
+      "source": "内建网格、曲线、材质节点与驱动器，无外部图像及模型依赖"
+    },
+    {
+      "item": "图案和字形",
+      "evidence": "各镜 Solstice 和 F O L I O 曲线对象",
+      "source": "本项目绘制的曲线和网格"
+    },
+    {
+      "item": "声音",
+      "evidence": "06_audio/Folio_score.wav、Folio_paper.wav、Folio_mix.wav",
+      "source": "本项目合成，无外部音频引用"
+    },
+    {
+      "item": "核验图字体",
+      "evidence": "08_preview 中的 JPG 联系表",
+      "source": "Windows 本机 Georgia、Arial、Arial Bold，仅交付栅格图片，不附字体软件"
+    }
+  ],
+  "confirmed": "2026-12-18"
+}

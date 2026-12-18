@@ -1,0 +1,299 @@
+{
+  "video": [
+    {
+      "path": "07_output/FOLIO_60s_1080p24.mp4",
+      "frames": 1440,
+      "seconds": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "082083962d95cbd2813ed230fe73f6a8e5fa2cd7ee64286f360586e1a3bbc45b",
+      "comparison": {
+        "frames": 1440,
+        "comparison": "160x90 RGB, 8-bit",
+        "mean_abs_error": 1.7266,
+        "max_frame_mean_abs_error": 2.3763,
+        "largest_at": 481
+      }
+    },
+    {
+      "path": "08_preview/FOLIO_60s_review.mp4",
+      "frames": 1440,
+      "seconds": 60,
+      "resolution": [
+        1280,
+        720
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "e955e89a7b4e27976a47c3ee5efff1a395a420025a12bb532945e2a83aae1199"
+    },
+    {
+      "path": "08_preview/SH010_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "2d10958cef6926163e55962ec073b272aecb3486421024cbe74f02c88472ef7d"
+    },
+    {
+      "path": "08_preview/SH020_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "c6077782c1f638890547acbd5e1f3c159d69386fee3ca319a61dda7647f380d4"
+    },
+    {
+      "path": "08_preview/SH030_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "cbaa696249f76948f041743832c43c3c269cccaf8cd3ef78fcedd98a25ea26be"
+    },
+    {
+      "path": "08_preview/SH040_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "d1bb1fe81926c217fad67bf76b65bc01031a28c3f5733f48e97477c1b43d567d"
+    },
+    {
+      "path": "08_preview/SH050_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "feb20eca9346d23019fffd7ced54f5d2c6ccb7da4f00dc1e75cb10c05419e7b2"
+    },
+    {
+      "path": "08_preview/SH060_review.mp4",
+      "frames": 240,
+      "seconds": 10,
+      "resolution": [
+        960,
+        540
+      ],
+      "fps": 24,
+      "video": "H.264",
+      "audio": "AAC stereo 48000 Hz",
+      "sha256": "c307075f008a936211af2c848b0d00eae1cdc79ece2f7396d316785ff7c8c5ec"
+    }
+  ],
+  "edit": [
+    {
+      "shot": "SH010",
+      "frame": 1,
+      "timeline": 1,
+      "max_diff": 2,
+      "mean_diff": 0.3294
+    },
+    {
+      "shot": "SH010",
+      "frame": 120,
+      "timeline": 120,
+      "max_diff": 2,
+      "mean_diff": 0.3343
+    },
+    {
+      "shot": "SH010",
+      "frame": 240,
+      "timeline": 240,
+      "max_diff": 2,
+      "mean_diff": 0.3396
+    },
+    {
+      "shot": "SH020",
+      "frame": 1,
+      "timeline": 241,
+      "max_diff": 2,
+      "mean_diff": 0.3386
+    },
+    {
+      "shot": "SH020",
+      "frame": 120,
+      "timeline": 360,
+      "max_diff": 2,
+      "mean_diff": 0.3453
+    },
+    {
+      "shot": "SH020",
+      "frame": 240,
+      "timeline": 480,
+      "max_diff": 2,
+      "mean_diff": 0.3409
+    },
+    {
+      "shot": "SH030",
+      "frame": 1,
+      "timeline": 481,
+      "max_diff": 2,
+      "mean_diff": 0.3268
+    },
+    {
+      "shot": "SH030",
+      "frame": 120,
+      "timeline": 600,
+      "max_diff": 2,
+      "mean_diff": 0.3222
+    },
+    {
+      "shot": "SH030",
+      "frame": 240,
+      "timeline": 720,
+      "max_diff": 2,
+      "mean_diff": 0.3469
+    },
+    {
+      "shot": "SH040",
+      "frame": 1,
+      "timeline": 721,
+      "max_diff": 2,
+      "mean_diff": 0.3525
+    },
+    {
+      "shot": "SH040",
+      "frame": 120,
+      "timeline": 840,
+      "max_diff": 2,
+      "mean_diff": 0.3549
+    },
+    {
+      "shot": "SH040",
+      "frame": 240,
+      "timeline": 960,
+      "max_diff": 2,
+      "mean_diff": 0.3522
+    },
+    {
+      "shot": "SH050",
+      "frame": 1,
+      "timeline": 961,
+      "max_diff": 2,
+      "mean_diff": 0.3446
+    },
+    {
+      "shot": "SH050",
+      "frame": 120,
+      "timeline": 1080,
+      "max_diff": 2,
+      "mean_diff": 0.3338
+    },
+    {
+      "shot": "SH050",
+      "frame": 240,
+      "timeline": 1200,
+      "max_diff": 2,
+      "mean_diff": 0.333
+    },
+    {
+      "shot": "SH060",
+      "frame": 1,
+      "timeline": 1201,
+      "max_diff": 2,
+      "mean_diff": 0.3332
+    },
+    {
+      "shot": "SH060",
+      "frame": 120,
+      "timeline": 1320,
+      "max_diff": 2,
+      "mean_diff": 0.34
+    },
+    {
+      "shot": "SH060",
+      "frame": 240,
+      "timeline": 1440,
+      "max_diff": 2,
+      "mean_diff": 0.3407
+    }
+  ],
+  "frames": [
+    {
+      "shot": "SH010",
+      "frames": 240,
+      "bit_depth": 16,
+      "min_luma": 129.325,
+      "max_luma": 167.551,
+      "max_change": 7.214,
+      "change_at": 163
+    },
+    {
+      "shot": "SH020",
+      "frames": 240,
+      "bit_depth": 16,
+      "min_luma": 120.719,
+      "max_luma": 153.01,
+      "max_change": 1.721,
+      "change_at": 189
+    },
+    {
+      "shot": "SH030",
+      "frames": 240,
+      "bit_depth": 16,
+      "min_luma": 121.006,
+      "max_luma": 151.117,
+      "max_change": 2.664,
+      "change_at": 130
+    },
+    {
+      "shot": "SH040",
+      "frames": 240,
+      "bit_depth": 16,
+      "min_luma": 110.089,
+      "max_luma": 142.873,
+      "max_change": 16.204,
+      "change_at": 118
+    },
+    {
+      "shot": "SH050",
+      "frames": 240,
+      "bit_depth": 16,
+      "min_luma": 114.41,
+      "max_luma": 149.339,
+      "max_change": 2.355,
+      "change_at": 122
+    },
+    {
+      "shot": "SH060",
+      "frames": 240,
+      "bit_depth": 16,
+      "min_luma": 133.287,
+      "max_luma": 164.519,
+      "max_change": 2.838,
+      "change_at": 75
+    }
+  ]
+}

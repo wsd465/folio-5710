@@ -1,0 +1,7 @@
+﻿镜号,时段（秒）,图序数量,核对帧,逐镜视频,参考图目录,剪辑与原图最大通道差（8位）,结果
+SH010,0–10,240,1 / 120 / 240,SH010_review.mp4,Reference/SH010,2,通过
+SH020,10–20,240,1 / 120 / 240,SH020_review.mp4,Reference/SH020,2,通过
+SH030,20–30,240,1 / 120 / 240,SH030_review.mp4,Reference/SH030,2,通过
+SH040,30–40,240,1 / 120 / 240,SH040_review.mp4,Reference/SH040,2,通过
+SH050,40–50,240,1 / 120 / 240,SH050_review.mp4,Reference/SH050,2,通过
+SH060,50–60,240,1 / 120 / 240,SH060_review.mp4,Reference/SH060,2,通过
